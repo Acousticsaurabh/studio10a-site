@@ -141,6 +141,7 @@ footer a { color:inherit; text-decoration:none; opacity:.85; }
 .swatches { display:flex; gap:.45rem; margin-top:1rem; flex-wrap:wrap; }
 .swatches i { width:1.5rem; height:1.5rem; border-radius:50%; display:block; border:1px solid var(--rule); }
 .check { font-family:var(--mono); font-size:.62rem; color:var(--faint); word-break:break-all; margin-top:.6rem; }
+code { font-family:var(--mono); font-size:.8em; background:var(--tint); padding:.05rem .3rem; border:1px solid var(--rule); }
 .note { border-left:3px solid var(--gold); padding:.6rem 1rem; margin-top:1.4rem; color:var(--soft); font-size:.9rem; max-width:60ch; background:var(--tint); }
 </style>
 </head>
@@ -267,6 +268,53 @@ footer a { color:inherit; text-decoration:none; opacity:.85; }
     </div>
     <p class="meta">Version 1.6 &middot; Android 8+ &middot; signed by Studio10a Productions</p>
     <p class="check">SHA-256 8497394f8d93987c21b776d4f05c52d3e22964ae50016900a770224c05c5a7c3</p>
+  </div>
+</section>
+
+<section class="slide" id="watch">
+  <div class="wrap cols">
+    <div class="t">
+      <span class="no">04</span>
+      <h2>On your <em>wrist</em> too</h2>
+      <p class="lede">A Galaxy Watch version: the whole watch face becomes the dial. Pick minutes, glance down, see how much is left. No phone needed.</p>
+      <ul class="ticks">
+        <li><b>Tap</b> the dial to pause, <b>hold</b> it to stop.</li>
+        <li><b>Buzzes</b> on your wrist when time's up, then counts overtime in red with a nudge every 5 minutes.</li>
+        <li><b>Always On:</b> a thin ring and the minutes left stay on the watch's Always On Display.</li>
+      </ul>
+      <p class="small">For Galaxy Watch 4 and newer, and other Wear OS 3+ watches.</p>
+      <div class="ctas">
+        <a class="cta primary" href="assets/focusfloat/FocusFloat-Watch.apk" download="FocusFloat-Watch.apk">Download for watch</a>
+      </div>
+      <p class="meta">Watch 1.0 &middot; 5.6 MB &middot; signed by Studio10a Productions</p>
+      <p class="check">SHA-256 2743d991521d3fb4d8229514ac2b4a889fad313aa9022fca245de283b63e894f</p>
+    </div>
+    <div class="fig"><svg class="phone" viewBox="0 0 220 260" role="img" aria-label="Galaxy Watch showing the Focus Float dial">
+  <rect class="body" x="70" y="0" width="80" height="40" rx="10"/>
+  <rect class="body" x="70" y="220" width="80" height="40" rx="10"/>
+  <circle class="body" cx="110" cy="130" r="98"/>
+  <circle cx="110" cy="130" r="86" fill="#000"/>
+  <path d="M110 130 L110 50 A80 80 0 1 1 40.7 170 Z" fill="#FFB020"/>
+  <circle cx="110" cy="130" r="40" fill="#000"/>
+  <text class="t" x="110" y="136" text-anchor="middle" font-size="17">11:20</text>
+</svg></div>
+  </div>
+</section>
+
+<section class="slide tint" id="watch-install">
+  <div class="wrap">
+    <span class="no">05</span>
+    <h2>Getting it onto the <em>watch</em></h2>
+    <p class="lede">Watches don't install downloaded files directly. It's a one-time, ten-minute setup over Wi-Fi from your Mac or PC.</p>
+    <ol class="steps">
+      <li><b>Unlock developer options.</b> On the watch: Settings, About watch, Software information. Tap <b>Software version</b> seven times.</li>
+      <li><b>Turn on Wireless debugging.</b> Settings, Developer options: switch on <b>ADB debugging</b> and <b>Wireless debugging</b>. Watch and computer on the same Wi-Fi.</li>
+      <li><b>Get ADB on your computer.</b> Mac: <code>brew install android-platform-tools</code>. Windows: Google's "SDK Platform-Tools" download.</li>
+      <li><b>Pair.</b> On the watch, Wireless debugging, <b>Pair new device</b>. On the computer: <code>adb pair IP:PORT</code> and type the code shown.</li>
+      <li><b>Connect and install.</b> Use the IP and port on the main Wireless debugging screen: <code>adb connect IP:PORT</code>, then <code>adb install FocusFloat-Watch.apk</code>.</li>
+      <li><b>Done.</b> Focus Float is in the watch's app list. Turn Wireless debugging off again to save battery.</li>
+    </ol>
+    <p class="note">No computer? Some Wear OS installer apps on the Play Store can do the same from your phone over Wi-Fi, using the watch's Wireless debugging.</p>
   </div>
 </section>
 
