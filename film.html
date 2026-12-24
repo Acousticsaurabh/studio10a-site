@@ -24,17 +24,13 @@
   header a:hover { color:var(--gold); }
   .film { position:relative; aspect-ratio:16/9; background:#000; border:1px solid var(--rule); border-radius:12px; overflow:hidden; }
   .film iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .film button { position:absolute; inset:0; width:100%; height:100%; padding:0; border:0; background:none; cursor:pointer; }
-  .film button img { width:100%; height:100%; object-fit:cover; display:block; }
-  .film button span { position:absolute; left:50%; bottom:9%; transform:translateX(-50%); white-space:nowrap; padding:12px 24px; border-radius:999px; background:var(--gold); color:#14181E; font:600 16px/1.2 var(--body); }
-  .film button:hover span { background:#FFC92B; }
-  a:focus-visible, .film button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+  a:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
   .meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 28px; margin-top:22px; }
   h1 { margin:0; font:500 26px/1.2 var(--geo); }
   p { margin:4px 0 0; color:var(--soft); font-size:15px; }
   .dl { display:inline-block; padding:12px 22px; border:1px solid var(--gold); border-radius:999px; color:var(--gold); text-decoration:none; font-weight:600; }
   .dl:hover { background:var(--gold); color:#14181E; }
-  @media (max-width:560px) { .dl { width:100%; text-align:center; } .film button span { font-size:14px; padding:10px 18px; } header img { height:28px; } }
+  @media (max-width:560px) { .dl { width:100%; text-align:center; } header img { height:28px; } }
 </style>
 </head>
 <body>
@@ -43,21 +39,13 @@
     <a href="/" aria-label="Studio10a home"><img src="/assets/wordmark.png" alt="Studio10a"></a>
     <a href="/">Back to studio10a.com</a>
   </header>
-  <div class="film" id="film">
-    <button type="button" id="play"><img src="/assets/film/poster.jpg" alt="Saurabh Mehta profile film"><span>Play film</span></button>
+  <div class="film">
+    <iframe src="https://drive.google.com/file/d/1cTi8KJ02MmI2UwxBq9uJfxGOzEKsm7Sv/preview" title="Saurabh Mehta profile film" allow="autoplay; fullscreen" allowfullscreen></iframe>
   </div>
   <div class="meta">
     <div><h1>Saurabh Mehta</h1><p>Profile film, 3 min 24 sec, Full HD</p></div>
     <a class="dl" href="https://drive.usercontent.google.com/download?id=1cTi8KJ02MmI2UwxBq9uJfxGOzEKsm7Sv&amp;export=download&amp;confirm=t">Download the film (332 MB)</a>
   </div>
 </main>
-<script>
-document.getElementById("play").addEventListener("click", function () {
-  var f = document.createElement("iframe");
-  f.src = "https://drive.google.com/file/d/1cTi8KJ02MmI2UwxBq9uJfxGOzEKsm7Sv/preview";
-  f.title = "Saurabh Mehta profile film"; f.allow = "autoplay; fullscreen"; f.allowFullscreen = true;
-  document.getElementById("film").replaceChildren(f);
-});
-</script>
 </body>
 </html>
