@@ -49,13 +49,12 @@ nav a:hover,nav a.here{color:var(--gold)}
 .pic{position:relative;min-width:0}
 .pic img{width:100%;height:auto;background:#25282b}
 .hero .pic img{border-top:6px solid var(--blue)}
-.top ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr)}
+.top ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
 .top a{display:block;height:100%;padding:1.4rem 1.2rem;text-decoration:none;color:inherit}
 .top b{display:block;font-size:1.25rem;line-height:1.15;font-weight:800;margin-bottom:.4rem}
 .top span{font-size:.9rem}
 .c-blue{background:var(--blue);color:#06131F}.c-gold{background:var(--gold);color:#14181E}.c-ink{background:#2A2F38;color:#fff}
-@media(max-width:1100px){.top ul{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:620px){.top ul{grid-template-columns:repeat(2,1fr)}.top b{font-size:1.05rem}}
+@media(max-width:760px){.top ul{grid-template-columns:repeat(2,1fr)}.top b{font-size:1.05rem}}
 .safe{background:var(--blue);color:#06131F;padding:4.5rem 0}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1.6rem;margin-top:2rem}
 .ways div{border-top:4px solid #06131F;padding-top:.9rem}
@@ -161,17 +160,19 @@ summary{cursor:pointer;font-weight:800;font-size:clamp(1.6rem,3.4vw,2.8rem);line
       <div><p class="lede">A look, panels and tools for people who want to find things where their hands expect them. One install. Your current set-up is copied first.</p>
       <p class="btns"><a class="cta solid" href="https://payhip.com/b/8AnQJ">Download free</a><a class="cta" href="#find">See what is inside</a></p><p class="fine">ReaStudio is free: type zero at the checkout. REAPER itself has its own licence and a free trial from reaper.fm.</p></div>
     </div>
-    <figure class="pic "><img src="assets/reastudio/new/hero.webp" width="2600" height="1586" alt="ReaStudio in REAPER: track list, inspector, tool row, a band folder with guitars, keys and horns, and the mixer below" fetchpriority="high"></figure>
+    <figure class="pic "><picture><source media="(max-width:700px)" srcset="assets/reastudio/new/hero-film-phone.webp" width="1416" height="922"><img src="assets/reastudio/new/hero-film.webp" width="2600" height="1579" alt="ReaStudio in REAPER with a film open: its scenes in a strip above coloured tracks, the video player, the ReaStudio EQ and the mixer" fetchpriority="high"></picture></figure>
   </div>
 </header>
 <section class="top" aria-label="The strongest things">
   <ul>
     <li class="c-blue"><a href="#find"><b>Track, clip and channel</b><span>in one column beside your tracks</span></a></li>
     <li class="c-gold"><a href="#folders"><b>GROUP a folder</b><span>one click, and its tracks move together</span></a></li>
-    <li class="c-ink"><a href="#daws"><b>Bring your session (beta)</b><span>from Studio Pro, Logic and more</span></a></li>
-    <li class="c-ink"><a href="#fx"><b>Eight effects of our own</b><span>EQ to meter, in one look</span></a></li>
-    <li class="c-gold"><a href="#notes"><b>Tune a note</b><span>right inside REAPER</span></a></li>
-    <li class="c-blue"><a href="#safe"><b>A way back</b><span>give me my old REAPER</span></a></li>
+    <li class="c-ink"><a href="#film"><b>See every scene</b><span>film frames above your song</span></a></li>
+    <li class="c-blue"><a href="#daws"><b>Bring your session (beta)</b><span>from Studio Pro, Logic and more</span></a></li>
+    <li class="c-gold"><a href="#fx"><b>Eight effects of our own</b><span>EQ to meter, in one look</span></a></li>
+    <li class="c-blue"><a href="#notes"><b>Tune a note</b><span>right inside REAPER</span></a></li>
+    <li class="c-ink"><a href="#icons"><b>53 icons</b><span>drums to choir</span></a></li>
+    <li class="c-gold"><a href="#safe"><b>A way back</b><span>give me my old REAPER</span></a></li>
   </ul>
 </section>
 <section class="safe" id="safe">
@@ -206,6 +207,12 @@ summary{cursor:pointer;font-weight:800;font-size:clamp(1.6rem,3.4vw,2.8rem);line
 </tbody></table><figure class="pic"><img src="assets/reastudio/new/session.webp" width="1320" height="1150" alt="The window that brings in a song: a box to drop the file on, and a tile for every kind of file it opens" loading="lazy"></figure></div>
   </div>
 </section>
+<section class="feat dark" id="film">
+  <div class="wrap">
+    <div class="head"><div><p class="kicker">Working to a film</p><h2>Scoring to picture?<br>See every scene.</h2></div><div class="say"><p>Pick the video clip, run one tool, and its frames line up above your song. Zoom in and more appear. You can see where a scene changes before you play it.</p><p>The tool is Video Thumbnail Lane. The pictures are cut by ffmpeg, a free program by the FFmpeg project, and you need it installed.</p></div></div>
+    <figure class="pic"><picture><source media="(max-width:700px)" srcset="assets/reastudio/new/scenes-phone.webp" width="1166" height="442"><img src="assets/reastudio/new/scenes.webp" width="2400" height="650" alt="A strip of film scenes on the track above the song, from a sunrise to a night road, with coloured drum and percussion tracks below" loading="lazy"></picture></figure>
+  </div>
+</section>
 <section class="feat " id="notes">
   <div class="wrap split">
     <div class="head"><div><p class="kicker">Tune a note</p><h2>See the line.<br>Drag the note.</h2></div><div class="say"><p>Select a clip and see what was sung or played as notes. Drag pitch or timing, calm a vibrato, tune to a scale, or read the names as Sa Re Ga. The recording itself is never changed.</p><p>It opens as a window inside REAPER, and on a Mac you can also add it as a plug-in, still a beta. It suits one voice or instrument. Chords work on clips up to 3 minutes, for pitch and mute.</p></div></div>
@@ -215,7 +222,7 @@ summary{cursor:pointer;font-weight:800;font-size:clamp(1.6rem,3.4vw,2.8rem);line
 <section class="feat gold" id="folders">
   <div class="wrap">
     <div class="head"><div><p class="kicker">Folders and groups</p><h2>Group a whole folder<br>with one click.</h2></div><div class="say"><p>Every folder track gets a GROUP button. Its tracks edit, mute, solo and follow volume together. Click again to let go.</p><p>Switch on Folder Events and a box appears over each stretch of clips. Move, split or copy the box and the clips follow.</p></div></div>
-    <figure class="pic "><img src="assets/reastudio/new/folders.webp" width="2016" height="514" alt="A Rhythm folder with drums, congas, tambourine, shaker and rims, and a box over each stretch of clips" loading="lazy"></figure><div class="sub" id="film"><div class="subtext"><h3>Working to a film? See every scene.</h3><p>Pick a video clip, run Video Thumbnail Lane, and its pictures line up above the song. Zoom in and more appear. It uses ffmpeg, a free program.</p></div><figure class="pic"><img src="assets/reastudio/new/thumbs.webp" width="2200" height="285" alt="A strip of film pictures on the track above the song, each one where its scene starts" loading="lazy"></figure></div>
+    <figure class="pic "><img src="assets/reastudio/new/folders.webp" width="2016" height="514" alt="A Rhythm folder with drums, congas, tambourine, shaker and rims, and a box over each stretch of clips" loading="lazy"></figure>
   </div>
 </section>
 <section class="feat " id="mixing">
