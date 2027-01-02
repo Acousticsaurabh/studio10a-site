@@ -683,6 +683,32 @@ footer .fdot:hover,footer .fdot:focus-visible{opacity:1;transform:scale(1.35)}
 </div>
 </div>
 </section>
+<section class="hands" id="collaborators">
+<style>
+.hands .box{position:relative;z-index:2;overflow:hidden;border:1px solid var(--rule);background:#14262B;aspect-ratio:5/3;max-width:44rem;margin-top:1.6rem}
+.hands .box iframe{position:absolute;top:0;left:0;border:0;width:1000px;height:600px;transform-origin:0 0}
+.hands .by{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;max-width:44rem;margin-top:1rem}
+.hands h3{font-family:var(--geo);font-weight:600;font-size:1.2rem}
+.hands .by a{font-family:var(--geo);font-weight:600;font-size:.9rem;line-height:1.9;color:var(--blue-deep);text-decoration:none}
+.hands .by a:hover{text-decoration:underline}
+@media(max-width:600px){.hands .box{width:100vw;max-width:none;margin-inline:calc(50% - 50vw);border-inline:0}}
+</style>
+<div class="wrap">
+<p class="kicker">Collaborators</p>
+<h2>Our helping <em>hands</em></h2>
+<p style="max-width:54ch; color:var(--soft)">Some projects need one more room. These are the studios we call, and they call us too.</p>
+<div class="box"><iframe allow="autoplay" loading="lazy" src="bubblewrap.html?mini&amp;who&amp;v=6" title="Studio Bubble Wrap, the whole website in a small box"></iframe></div>
+<div class="by"><h3>Studio Bubble Wrap</h3><a href="https://www.studiobubblewrap.com">Visit Studio Bubble Wrap</a></div>
+</div>
+<script>
+// the site is laid out at its real size, then shrunk to fit the box
+(function () {
+  var b = document.querySelector('.hands .box'), f = b.firstElementChild;
+  var fit = function () { var w = b.clientWidth, h = b.clientHeight, full = w < 560 ? 780 : 1000; f.style.width = full + 'px'; f.style.height = Math.ceil(full * h / w) + 'px'; f.style.transform = 'scale(' + w / full + ')'; };
+  fit(); if (window.ResizeObserver) new ResizeObserver(fit).observe(b); else addEventListener('resize', fit);
+})();
+</script>
+</section>
 <hr class="goldbar"/>
 <section class="contact" id="contact">
 <div class="wrap">
