@@ -150,27 +150,27 @@ footer a { color:inherit; text-decoration:none; opacity:.85; }
   .studio .what{max-width:27rem;color:var(--soft);font-size:.95rem}
   .studio .go a{display:block;font-family:var(--geo);font-weight:600;font-size:.9rem;line-height:1.9;color:var(--blue-deep);text-decoration:none}
   .studio .go a:hover{text-decoration:underline}
-  @media(max-width:600px){.box{aspect-ratio:375/600}}
+  @media(max-width:600px){.box{margin-inline:calc(50% - 50vw);border-inline:0}}
   </style>
   <div class="wrap">
     <span class="kicker">Collaborators</span>
     <h2>Our helping <em>hands</em></h2>
     <p class="lede">Some projects need one more room. These are the studios we call, and they call us too.</p>
     <div class="studio">
-      <div class="box"><iframe src="bubblewrap.html?mini&amp;v=3" title="Studio Bubble Wrap, the whole website in a small box" loading="lazy" allow="autoplay"></iframe></div>
+      <div class="box"><iframe src="bubblewrap.html?mini&amp;v=4" title="Studio Bubble Wrap, the whole website in a small box" loading="lazy" allow="autoplay"></iframe></div>
       <div class="say">
         <div>
           <h3>Studio Bubble Wrap</h3>
           <p class="what">Their whole website is in that box. Scroll it sideways, and pop a few bubbles.</p>
         </div>
-        <p class="go"><a href="bubblewrap.html?v=3">Open it full size</a><a href="https://www.studiobubblewrap.com">Visit Studio Bubble Wrap</a></p>
+        <p class="go"><a href="bubblewrap.html?v=4">Open it full size</a><a href="https://www.studiobubblewrap.com">Visit Studio Bubble Wrap</a></p>
       </div>
     </div>
   </div>
   <script>
   // each site is laid out at its real size, then shrunk to fit its box
   (function () {
-    var fit = function (b) { var f = b.firstElementChild, w = b.clientWidth, h = b.clientHeight, full = w < 560 ? 375 : 1000; f.style.width = full + 'px'; f.style.height = Math.ceil(full * h / w) + 'px'; f.style.transform = 'scale(' + w / full + ')'; };
+    var fit = function (b) { var f = b.firstElementChild, w = b.clientWidth, h = b.clientHeight, full = w < 560 ? 780 : 1000; f.style.width = full + 'px'; f.style.height = Math.ceil(full * h / w) + 'px'; f.style.transform = 'scale(' + w / full + ')'; };
     document.querySelectorAll('.box').forEach(function (b) { fit(b); if (window.ResizeObserver) new ResizeObserver(function () { fit(b); }).observe(b); else addEventListener('resize', function () { fit(b); }); });
   })();
   </script>
